@@ -1,14 +1,6 @@
 # MeowMart E-Commerce
 
-A cat store e-commerce web application developed for Web Application Development coursework.
-
-## Technologies
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
-- XAMPP
+A cat store e-commerce web application developed using PHP, MySQL, HTML, CSS and JavaScript.
 
 ## Status
-🚧 Work In Progress 🚧
+🚧 Work In Progress
