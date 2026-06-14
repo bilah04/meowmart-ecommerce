@@ -32,7 +32,7 @@ $current_category = isset($_GET['category']) ? $_GET['category'] : '';
                         <i class="bi bi-star"></i>
                         <span class="review-count">(10)</span>
                     </div>
-                    <a href="product_details.php?id=<?php echo $i; ?>" class="view-btn">View Product</a>
+                    <a href="product-details.php?id=<?php echo $i; ?>" class="view-btn">View Product</a>
                 </div>
             <?php endfor; ?>
         </section>
@@ -79,7 +79,7 @@ $current_category = isset($_GET['category']) ? $_GET['category'] : '';
                                 <i class="bi bi-star"></i>
                                 <span class="review-count">(10)</span>
                             </div>
-                            <a href="product_details.php?id=<?php echo $i; ?>" class="view-btn">View Product</a>
+                            <a href="product-details.php?id=<?php echo $i; ?>" class="view-btn">View Product</a>
                         </div>
                     <?php endfor; ?>
                 </section>
